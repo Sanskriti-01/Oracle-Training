@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function studentinput(){
+            name=prompt("enter your name:")
+            rollno=prompt("enter your roll number:")
+            sub1=prompt("enter ur sub1")
+            sub2=prompt("enter ur sub2")
+            marks1=prompt("marks1")
+            marks2=prompt("marks2")
+            calculate(marks1,marks2)
+            
+        }
+        function calculate(){
+            total=parseInt(marks1)+parseInt(marks2)
+             totalmarks=total/2
+             document.write("Average Marks: " + totalmarks + "<br>")
+        
+        
+        if(totalmarks>=75&&totalmarks<=100){
+            document.write("A")
+
+        }
+        else if(totalmarks>=60&&totalmarks<75){
+            document.write("B")
+        }
+        else if(totalmarks>=50&&totalmarks<60){
+            document.write("C")
+        }
+        else{
+            document.write("fail")
+        }
+        document.write(marks1+"<br>")
+        document.write(marks2+"<br>")
+    }
+    studentinput()
+    </script>
+
+</body>
+</html>

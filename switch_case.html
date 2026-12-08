@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    a= parseFloat(prompt("enter the number"))
+    b=parseFloat(prompt("enter the number"))
+    ch=prompt("enter the operator")
+    switch(ch){
+        case '+':
+            document.write("sum is:"+(a+b))
+            break;
+            case '-':
+            document.write("sub is:"+(a-b))
+            break;
+           case '*':
+            document.write("mul is:"+(a*b))
+            break;
+            case '/':
+            if(b==0){
+                document.write("div is not possible")
+            }
+            else{
+            document.write("div is:"+(a/b))
+            break;
+        }
+        default:
+            document.write("invalid operator")
+    }
+    </script>
+</body>
+</html>
