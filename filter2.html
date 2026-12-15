@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    const employees=[{
+            "id":1001,
+            "name":"sada verma",
+            "dob":"29 nov 2026",
+        },
+        {
+            "id":1002,
+            "name":"riya yadav",
+            "dob":"5 nov 2026",
+        },
+        {
+            "id":1003,
+            "name":"suru bhatia",
+            "dob":"9 nov 2026",
+        },
+        {
+            "id":1004,
+            "name":"sansu rastogi",
+            "dob":"10 nov 2026",
+        },
+        {
+            "id":1005,
+            "name":"krittika kumari",
+            "dob":"11 nov 2026",
+        },
+        {
+            "id":1006,
+            "name":"koko melon",
+            "dob":"13 nov 2026",
+        },
+        {
+            "id":1007,
+            "name":"soha khan",
+            "dob":"15 nov 2026",
+        },
+        {
+            "id":1008,
+            "name":"suku khanna",
+            "dob":"14 nov 2026",
+        }];
+        //sort by name and disply it
+        //filter by name ends with kumari n sort n display
+         document.write(JSON.stringify(employees))
+         document.write("<p> sort <br>"
+            +JSON.stringify(employees.sort((a,b)=>a.name.localeCompare(b.name)),))
+       
+            document.write("<p> sorted by name<br>"+ JSON.stringify(employees))
+                var emp1=employees.filter(a => a.name.endsWith("kumari"))
+                document.write("<p><br>filtered value"+JSON.stringify(emp1))
+
+
+</script> 
+</body>
+</html>

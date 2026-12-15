@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const book={
+            isbn:88787878,
+            bname:'javascript for beginner',
+            cost:1200,
+            displayBook(){
+                alert("book is"+JSON.
+                    stringify(book))
+                },
+
+           };
+        const employees=[{
+            "id":1001,
+            "name":"sada",
+            "dob":"29 nov 2026",
+        },
+        {
+            "id":1002,
+            "name":"riya",
+            "dob":"5 nov 2026",
+        },
+        {
+            "id":1003,
+            "name":"suru",
+            "dob":"9 nov 2026",
+        },
+        {
+            "id":1004,
+            "name":"sansu",
+            "dob":"10 nov 2026",
+        },
+        {
+            "id":1005,
+            "name":"krittika",
+            "dob":"11 nov 2026",
+        },
+        {
+            "id":1006,
+            "name":"koko",
+            "dob":"13 nov 2026",
+        },
+        {
+            "id":1007,
+            "name":"soha",
+            "dob":"15 nov 2026",
+        },
+        {
+            "id":1008,
+            "name":"suku",
+            "dob":"14 nov 2026",
+        }];
+
+        document.write("book info<p>")
+
+            document.write("<br>book in json format <br>"+JSON.stringify(book)+"<br>");
+            book.displayBook();
+            document.write("all employees"+ JSON.stringify(employees));
+            document.write("<table style='border :1px solid black'>");
+                for(const emp of employees){
+                    document.write("<tr>");
+                    document.write("<td>" + emp.name + "</td>");
+                    document.write("<td>" + emp.dob + "</<td>");
+                    document.write("<td>" + emp.id + "</td>");
+                    document.write("</td>");
+
+                }
+
+            
+
+                </script>
+
+</body>
+</html>

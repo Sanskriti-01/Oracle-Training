@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var ar1=[11,1,10,0,2,4,5]
+        console.log(ar1)
+        var p=ar1.push(99)
+        console.log('pushed element is at',p,'position')
+        console.log('after push',ar1)
+
+        var s=ar1.pop()
+        console.log('after pop',ar1,'popped element is',s)
+
+        ar1.unshift(88);//unshift and add element at first position
+        console.log('after unshift',ar1)
+
+        s=ar1.shift()//shift and remove element from first position
+        console.log('after shift',ar1,'popped element is',s)
+
+        var k=ar1.join(",")
+        console.log('after join',k)
+
+        ar1.reverse()
+        console.log('after reverse',ar1)
+
+        ar1.splice(2,3)//splice and remove element from any position
+        ar1.splice(2,0,7)
+
+    function num_sort(a,b){
+        return a-b
+    }
+    ar1.sort(num_sort)
+    console.log('after sort',ar1)
+    var fruits=['jackfruit','mango','apple','guava','banana']
+    console.log('unsorted',fruits)
+    console.log('sorted',fruits.sort())
+       </script>
+</body>
+</html>
